@@ -10,7 +10,7 @@ Assumes the following datasets are attached to the Kaggle notebook:
   - engrsanaullahkk/vpr-svox-dataset     → (SVOX images)
   - engrsanaullahkk/st-lucia-vpr         → (St Lucia images)
 
-Output files are written to /kaggle/working/epr_tro_results/
+Output files are written to /kaggle/working/epr_results/
 """
 import os
 import sys
@@ -18,13 +18,13 @@ import sys
 # ── Set Kaggle paths ────────────────────────────────────────────────────────
 os.environ["EPR_NODECACHE"]  = "/kaggle/input/datasets/engrsanaullahkk/nodecache"
 os.environ["EPR_CACHE_READ"] = "/kaggle/input/datasets/engrsanaullahkk/epr-cache-export"
-os.environ["EPR_CACHE_WRITE"]= "/kaggle/working/epr_tro_cache"
+os.environ["EPR_CACHE_WRITE"]= "/kaggle/working/epr_cache"
 os.environ["EPR_KITTI360_ROOT"] = "/kaggle/input/datasets/engrsanaullahkk/aberystwyth/unwrapped_high"
 os.environ["EPR_SVOX_ROOT"]    = "/kaggle/input/datasets/engrsanaullahkk/vpr-svox-dataset/images/test"
 os.environ["EPR_STLUCIA_ROOT"] = ("/kaggle/input/datasets/engrsanaullahkk/"
                                   "st-lucia-vpr/st_lucia/st_lucia/images/test")
 
-OUT_DIR = "/kaggle/working/epr_tro_results"
+OUT_DIR = "/kaggle/working/epr_results"
 os.makedirs(OUT_DIR, exist_ok=True)
 
 # ── Add src to path ─────────────────────────────────────────────────────────
@@ -57,6 +57,6 @@ for f in sorted(os.listdir(OUT_DIR)):
 
 # ── Package outputs for download ─────────────────────────────────────────────
 import shutil
-archive = "/kaggle/working/epr_tro_outputs"
+archive = "/kaggle/working/epr_outputs"
 shutil.make_archive(archive, "zip", OUT_DIR)
 print("\nArchive ready:", archive + ".zip")
