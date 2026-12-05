@@ -1,6 +1,6 @@
-# EPR-: Eligible-Pair Rule Experiments
+# EPR: Eligible-Pair Rule Experiments
 
-Code and results for the IEEE  paper:
+Code and results for the paper:
 
 > **"Eligible-Pair Rule: A Principled Framework for Evaluating Place Recognition with Geometric Consistency"**
 
@@ -9,7 +9,7 @@ Code and results for the IEEE  paper:
 ## Repository layout
 
 ```
-epr-/
+eligible-pair-rule/
 ├── src/
 │   ├── run_experiments.py   ← main entry point
 │   ├── features.py          ← DINOv2 extraction + cache logic
@@ -58,7 +58,7 @@ Set environment variables before running, **or** edit the `PATHS` block at the t
 | `EPR_STLUCIA_ROOT` | St Lucia test split | `/data/StLucia/images/test` |
 | `EPR_NCLT_ROOT` | NCLT sequences | `/data/NCLT` |
 | `EPR_NODECACHE` | Pre-extracted KITTI .npy files | `/data/nodecache` |
-| `EPR_CACHE_READ` | Read-only pre-computed cache | `/data/epr--cache-export` |
+| `EPR_CACHE_READ` | Read-only pre-computed cache | `/data/epr-cache-export` |
 | `EPR_CACHE_WRITE` | Working cache (auto-created) | `./cache` |
 
 ### Nodecache format (KITTI)
@@ -82,7 +82,7 @@ The script loads these directly and skips GPU extraction entirely.
 
 1. Attach your datasets to the notebook as:
    - `engrsanaullahkk/nodecache`
-   - `engrsanaullahkk/epr--cache-export`
+   - `engrsanaullahkk/epr-cache-export`
    - `engrsanaullahkk/aberystwyth`
    - `engrsanaullahkk/vpr-svox-dataset`
    - `engrsanaullahkk/st-lucia-vpr`
