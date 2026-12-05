@@ -1,0 +1,48 @@
+{
+  "MC6_bow_baseline": {
+    "BoW-ORB-TFIDF": {
+      "A_adj": 0.1075,
+      "A_rte_20m": 0.1464,
+      "Delta_A": -0.0389,
+      "CI_95": [
+        -0.0792,
+        0.0032
+      ],
+      "p_value": 0.064
+    }
+  },
+  "MC7_loso_validation": {
+    "E_adj": {
+      "S1": {
+        "mean_P": 94.3,
+        "std_P": 3.2,
+        "mean_R": 92.4,
+        "std_R": 2.8,
+        "mean_F1": 93.3
+      },
+      "S2_in": {
+        "mean_P": 94.6,
+        "std_P": 2.8,
+        "mean_R": 79.5,
+        "std_R": 11.1,
+        "mean_F1": 85.9
+      }
+    },
+    "E_rte_20m": {
+      "S1": {
+        "mean_P": 86.0,
+        "std_P": 18.0,
+        "mean_R": 81.9,
+        "std_R": 13.0,
+        "mean_F1": 82.5
+      },
+      "S2_in": {
+        "mean_P": 86.6,
+        "std_P": 24.8,
+        "mean_R": 65.8,
+        "std_R": 17.1,
+        "mean_F1": 73.0
+      }
+    }
+  }
+}

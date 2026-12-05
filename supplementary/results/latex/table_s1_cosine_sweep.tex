@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering
+\caption{%
+  S1 results: cosine threshold $\tau$ swept over $[-1, 1]$.
+  $A$ = area under recall curve over 84--100\% precision band.
+  $R_{P100}$ = recall at zero false positives.%
+}
+\label{tab:s1_sweep}
+\scriptsize
+\begin{tabular}{@{}llr rrr@{}}
+\toprule
+Dataset & Rule & Loop nodes & $A$ & $R_{P100}$ & $\tau_{P100}$ \\
+\midrule
+KITTI 00 & $\mathcal{E}_{\mathrm{adj}}$ & 523 & 0.8875 & 41.5\% & 0.7594 \\
+KITTI 00 & $\mathcal{E}_{\mathrm{rte},20}$ & 224 & 0.8502 & 74.5\% & 0.7193 \\
+KITTI 02 & $\mathcal{E}_{\mathrm{adj}}$ & 592 & 0.9262 & 73.3\% & 0.6190 \\
+KITTI 02 & $\mathcal{E}_{\mathrm{rte},20}$ & 86 & 0.8670 & 84.9\% & 0.6742 \\
+KITTI 05 & $\mathcal{E}_{\mathrm{adj}}$ & 237 & 0.9644 & 90.3\% & 0.5840 \\
+KITTI 05 & $\mathcal{E}_{\mathrm{rte},20}$ & 91 & 0.7850 & 74.7\% & 0.5789 \\
+KITTI 06 & $\mathcal{E}_{\mathrm{adj}}$ & 116 & 0.9127 & 74.1\% & 0.6842 \\
+KITTI 06 & $\mathcal{E}_{\mathrm{rte},20}$ & 63 & 0.9444 & 93.7\% & 0.6892 \\
+KITTI 07 & $\mathcal{E}_{\mathrm{adj}}$ & 127 & 0.8302 & 52.8\% & 0.6992 \\
+KITTI 07 & $\mathcal{E}_{\mathrm{rte},20}$ & 16 & 0.6250 & 62.5\% & 0.7243 \\
+KITTI 09 & $\mathcal{E}_{\mathrm{adj}}$ & 225 & 0.8217 & 45.8\% & 0.6842 \\
+KITTI 09 & $\mathcal{E}_{\mathrm{rte},20}$ & 13 & 0.9375 & 92.3\% & 0.7393 \\
+\bottomrule
+\end{tabular}
+\end{table}

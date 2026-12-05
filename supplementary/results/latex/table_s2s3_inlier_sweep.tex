@@ -1,0 +1,29 @@
+\begin{table}[t]
+\centering
+\caption{%
+  S2 (top-1 + local) and S3 (top-$K$ + local) results sweeping the
+  geometric inlier threshold $\tau_{\mathrm{in}}$ under each EPR rule.%
+}
+\label{tab:s2s3_inlier_sweep}
+\scriptsize
+\begin{tabular}{@{}llr rr rr@{}}
+\toprule
+& & & \multicolumn{2}{c}{S2 (Top-1 + Local)} & \multicolumn{2}{c}{S3 (Top-$K$ + Local)} \\
+\cmidrule(lr){4-5} \cmidrule(lr){6-7}
+Dataset & Rule & Loop nodes & $A$ & $R_{P100}$ & $A$ & $R_{P100}$ \\
+\midrule
+KITTI 00 & $\mathcal{E}_{\mathrm{adj}}$ & 523 & 0.7990 & 35.6\% & 0.6465 & 27.5\% \\
+KITTI 00 & $\mathcal{E}_{\mathrm{rte},20}$ & 224 & 0.8047 & 71.4\% & 0.7757 & 63.4\% \\
+KITTI 02 & $\mathcal{E}_{\mathrm{adj}}$ & 592 & 0.8087 & 51.4\% & 0.4471 & 13.7\% \\
+KITTI 02 & $\mathcal{E}_{\mathrm{rte},20}$ & 86 & 0.7406 & 61.6\% & 0.6570 & 57.0\% \\
+KITTI 05 & $\mathcal{E}_{\mathrm{adj}}$ & 237 & 0.9507 & 81.9\% & 0.8742 & 69.2\% \\
+KITTI 05 & $\mathcal{E}_{\mathrm{rte},20}$ & 91 & 0.7768 & 69.2\% & 0.7885 & 74.7\% \\
+KITTI 06 & $\mathcal{E}_{\mathrm{adj}}$ & 116 & 0.9014 & 59.5\% & 0.7899 & 45.7\% \\
+KITTI 06 & $\mathcal{E}_{\mathrm{rte},20}$ & 63 & 0.9315 & 92.1\% & 0.9177 & 74.6\% \\
+KITTI 07 & $\mathcal{E}_{\mathrm{adj}}$ & 127 & 0.7879 & 66.1\% & 0.6033 & 27.6\% \\
+KITTI 07 & $\mathcal{E}_{\mathrm{rte},20}$ & 16 & 0.6875 & 68.8\% & 0.4375 & 43.8\% \\
+KITTI 09 & $\mathcal{E}_{\mathrm{adj}}$ & 225 & 0.6903 & 0.9\% & 0.3361 & 0.9\% \\
+KITTI 09 & $\mathcal{E}_{\mathrm{rte},20}$ & 13 & 0.1538 & 15.4\% & 0.1538 & 15.4\% \\
+\bottomrule
+\end{tabular}
+\end{table}

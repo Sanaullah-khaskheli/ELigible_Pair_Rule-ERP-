@@ -1,0 +1,40 @@
+{
+  "map_nodes_kitti02": 835,
+  "global_db_mb": 6.52,
+  "local_kp_db_mb": 424.02,
+  "ms_per_local_pair": 17.28,
+  "rules": {
+    "E_adj": {
+      "mean_eligible_candidates": 556.5,
+      "global_search_ms": 0.0085,
+      "trigger_rate_pct": 54.1,
+      "mean_local_pairs_checked": 5.41,
+      "mean_local_verify_ms": 93.45,
+      "total_latency_ms": 93.46
+    },
+    "E_frm_100": {
+      "mean_eligible_candidates": 526.5,
+      "global_search_ms": 0.0082,
+      "trigger_rate_pct": 17.0,
+      "mean_local_pairs_checked": 1.7,
+      "mean_local_verify_ms": 29.33,
+      "total_latency_ms": 29.34
+    },
+    "E_rte_20m": {
+      "mean_eligible_candidates": 549.7,
+      "global_search_ms": 0.0087,
+      "trigger_rate_pct": 18.0,
+      "mean_local_pairs_checked": 1.8,
+      "mean_local_verify_ms": 31.05,
+      "total_latency_ms": 31.06
+    },
+    "E_rte_20m_online": {
+      "mean_eligible_candidates": 274.9,
+      "global_search_ms": 0.0085,
+      "trigger_rate_pct": 8.8,
+      "mean_local_pairs_checked": 0.88,
+      "mean_local_verify_ms": 15.17,
+      "total_latency_ms": 15.18
+    }
+  }
+}

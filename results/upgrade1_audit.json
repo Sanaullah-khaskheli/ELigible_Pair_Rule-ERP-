@@ -1,0 +1,102 @@
+{
+  "records": [
+    {
+      "paper": "FAB-MAP \\cite{cummins2008fabmap}",
+      "metrics": "PR curve, $R_{P100}$",
+      "gt_stated": "Yes",
+      "epr_stated": "No",
+      "code_epr": "Sliding window exclusion"
+    },
+    {
+      "paper": "DBoW2 \\cite{galvez2012bags}",
+      "metrics": "PR curve, $R_{P100}$",
+      "gt_stated": "Yes",
+      "epr_stated": "No",
+      "code_epr": "Covisibility / recent frames"
+    },
+    {
+      "paper": "SeqSLAM \\cite{milford2012seqslam}",
+      "metrics": "PR curve, AUC",
+      "gt_stated": "Yes",
+      "epr_stated": "No",
+      "code_epr": "Two-traverse gallery"
+    },
+    {
+      "paper": "ORB-SLAM \\cite{mur2015orb}",
+      "metrics": "PR, ATE",
+      "gt_stated": "Partial",
+      "epr_stated": "No",
+      "code_epr": "Covisibility graph filter"
+    },
+    {
+      "paper": "NetVLAD \\cite{arandjelovic2016netvlad}",
+      "metrics": "Recall@$K$",
+      "gt_stated": "Yes",
+      "epr_stated": "No",
+      "code_epr": "Disjoint query/db split"
+    },
+    {
+      "paper": "RTAB-Map \\cite{labbe2019rtab}",
+      "metrics": "PR, $R_{P100}$, ATE",
+      "gt_stated": "Yes",
+      "epr_stated": "No",
+      "code_epr": "Short-term memory buffer"
+    },
+    {
+      "paper": "VPR-Bench \\cite{zaffar2021vpr}",
+      "metrics": "Recall@$K$, EP",
+      "gt_stated": "Yes",
+      "epr_stated": "No",
+      "code_epr": "Dataset-dependent gallery"
+    },
+    {
+      "paper": "CosPlace \\cite{berton2022rethinking}",
+      "metrics": "Recall@$K$",
+      "gt_stated": "Yes",
+      "epr_stated": "No",
+      "code_epr": "Disjoint query/db split"
+    },
+    {
+      "paper": "LCDNet \\cite{cattaneo2022lcdnet}",
+      "metrics": "AP, Registration",
+      "gt_stated": "Yes",
+      "epr_stated": "No",
+      "code_epr": "Frame/time gap in eval script"
+    },
+    {
+      "paper": "EigenPlaces \\cite{berton2023eigenplaces}",
+      "metrics": "Recall@$K$",
+      "gt_stated": "Yes",
+      "epr_stated": "No",
+      "code_epr": "Disjoint query/db split"
+    },
+    {
+      "paper": "AnyLoc \\cite{keetha2023anyloc}",
+      "metrics": "Recall@$K$",
+      "gt_stated": "Yes",
+      "epr_stated": "No",
+      "code_epr": "Disjoint query/db split"
+    },
+    {
+      "paper": "SALAD \\cite{izquierdo2024optimal}",
+      "metrics": "Recall@$K$",
+      "gt_stated": "Yes",
+      "epr_stated": "No",
+      "code_epr": "Disjoint query/db split"
+    },
+    {
+      "paper": "SelaVPR \\cite{lu2024towards}",
+      "metrics": "Recall@$K$",
+      "gt_stated": "Yes",
+      "epr_stated": "No",
+      "code_epr": "Disjoint query/db split"
+    },
+    {
+      "paper": "Multimodal LCD \\cite{jiang2025multimodal}",
+      "metrics": "AP, Recall@100",
+      "gt_stated": "No",
+      "epr_stated": "No",
+      "code_epr": "Unstated"
+    }
+  ]
+}

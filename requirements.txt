@@ -1,0 +1,14 @@
+# Core scientific stack
+numpy>=1.24
+scipy>=1.10
+
+# Image loading
+Pillow>=9.0
+
+# Deep learning (GPU recommended)
+torch>=2.0
+transformers>=4.35   # for DINOv2 via facebook/dinov2-base
+
+# Optional — only needed if running LaTeX compilation locally
+# (not required for the Python experiments)
+# texlive is a system package; install via your OS package manager

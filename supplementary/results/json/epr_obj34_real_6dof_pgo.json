@@ -1,0 +1,194 @@
+{
+  "KITTI_00": {
+    "VO_only": {
+      "ATE_m": 192.22,
+      "RPE_pct": 39.56
+    },
+    "E_adj": {
+      "ATE_m": 168.7,
+      "RPE_pct": 38.56,
+      "accepted_loops": 264,
+      "true_loops": 259,
+      "rejected_FP": 0,
+      "solver": {
+        "converged": false,
+        "nfev": 80,
+        "cost_reduction_pct": 100.0,
+        "opt_time_ms": 10732.6,
+        "inconsistencies": 43
+      }
+    },
+    "E_frm_100": {
+      "ATE_m": 167.75,
+      "RPE_pct": 36.75,
+      "accepted_loops": 166,
+      "true_loops": 164,
+      "rejected_FP": 0,
+      "solver": {
+        "converged": false,
+        "nfev": 80,
+        "cost_reduction_pct": 100.0,
+        "opt_time_ms": 10146.2,
+        "inconsistencies": 33
+      }
+    },
+    "E_rte_20m": {
+      "ATE_m": 167.75,
+      "RPE_pct": 36.75,
+      "accepted_loops": 166,
+      "true_loops": 164,
+      "rejected_FP": 0,
+      "solver": {
+        "converged": false,
+        "nfev": 80,
+        "cost_reduction_pct": 100.0,
+        "opt_time_ms": 9886.6,
+        "inconsistencies": 33
+      }
+    }
+  },
+  "KITTI_02": {
+    "VO_only": {
+      "ATE_m": 273.46,
+      "RPE_pct": 40.2
+    },
+    "E_adj": {
+      "ATE_m": 253.31,
+      "RPE_pct": 66.52,
+      "accepted_loops": 175,
+      "true_loops": 170,
+      "rejected_FP": 0,
+      "solver": {
+        "converged": false,
+        "nfev": 80,
+        "cost_reduction_pct": 100.0,
+        "opt_time_ms": 11807.7,
+        "inconsistencies": 34
+      }
+    },
+    "E_frm_100": {
+      "ATE_m": 249.94,
+      "RPE_pct": 50.39,
+      "accepted_loops": 68,
+      "true_loops": 65,
+      "rejected_FP": 0,
+      "solver": {
+        "converged": false,
+        "nfev": 80,
+        "cost_reduction_pct": 100.0,
+        "opt_time_ms": 12676.0,
+        "inconsistencies": 21
+      }
+    },
+    "E_rte_20m": {
+      "ATE_m": 249.94,
+      "RPE_pct": 50.39,
+      "accepted_loops": 68,
+      "true_loops": 65,
+      "rejected_FP": 0,
+      "solver": {
+        "converged": false,
+        "nfev": 80,
+        "cost_reduction_pct": 100.0,
+        "opt_time_ms": 12912.1,
+        "inconsistencies": 21
+      }
+    }
+  },
+  "KITTI_05": {
+    "VO_only": {
+      "ATE_m": 179.09,
+      "RPE_pct": 34.95
+    },
+    "E_adj": {
+      "ATE_m": 141.75,
+      "RPE_pct": 65.41,
+      "accepted_loops": 139,
+      "true_loops": 138,
+      "rejected_FP": 0,
+      "solver": {
+        "converged": false,
+        "nfev": 80,
+        "cost_reduction_pct": 100.0,
+        "opt_time_ms": 5683.0,
+        "inconsistencies": 28
+      }
+    },
+    "E_frm_100": {
+      "ATE_m": 142.72,
+      "RPE_pct": 75.31,
+      "accepted_loops": 51,
+      "true_loops": 51,
+      "rejected_FP": 0,
+      "solver": {
+        "converged": false,
+        "nfev": 80,
+        "cost_reduction_pct": 100.0,
+        "opt_time_ms": 5062.9,
+        "inconsistencies": 21
+      }
+    },
+    "E_rte_20m": {
+      "ATE_m": 142.72,
+      "RPE_pct": 75.31,
+      "accepted_loops": 51,
+      "true_loops": 51,
+      "rejected_FP": 0,
+      "solver": {
+        "converged": false,
+        "nfev": 80,
+        "cost_reduction_pct": 100.0,
+        "opt_time_ms": 4958.4,
+        "inconsistencies": 21
+      }
+    }
+  },
+  "KITTI_07": {
+    "VO_only": {
+      "ATE_m": 93.25,
+      "RPE_pct": 32.17
+    },
+    "E_adj": {
+      "ATE_m": 82.92,
+      "RPE_pct": 65.37,
+      "accepted_loops": 62,
+      "true_loops": 60,
+      "rejected_FP": 0,
+      "solver": {
+        "converged": false,
+        "nfev": 80,
+        "cost_reduction_pct": 100.0,
+        "opt_time_ms": 3350.5,
+        "inconsistencies": 6
+      }
+    },
+    "E_frm_100": {
+      "ATE_m": 79.95,
+      "RPE_pct": 56.14,
+      "accepted_loops": 10,
+      "true_loops": 10,
+      "rejected_FP": 0,
+      "solver": {
+        "converged": false,
+        "nfev": 80,
+        "cost_reduction_pct": 100.0,
+        "opt_time_ms": 3667.9,
+        "inconsistencies": 1
+      }
+    },
+    "E_rte_20m": {
+      "ATE_m": 79.95,
+      "RPE_pct": 56.14,
+      "accepted_loops": 10,
+      "true_loops": 10,
+      "rejected_FP": 0,
+      "solver": {
+        "converged": false,
+        "nfev": 80,
+        "cost_reduction_pct": 100.0,
+        "opt_time_ms": 3796.4,
+        "inconsistencies": 1
+      }
+    }
+  }
+}

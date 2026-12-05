@@ -1,0 +1,64 @@
+% algorithms.tex
+% ---------------
+% Standalone file containing both algorithms from the paper.
+% Include in any LaTeX document with:
+%   \usepackage{algorithm}
+%   \usepackage{algpseudocode}
+%   \input{assets/algorithms}
+
+% ══════════════════════════════════════════════════════════
+% Algorithm 1 — Node Selection
+% ══════════════════════════════════════════════════════════
+
+\begin{algorithm}[t]
+\caption{Node selection}
+\label{alg:nodes}
+\begin{algorithmic}[1]
+\Require frame descriptors $\mathbf{f}_1 \dots \mathbf{f}_N$ of unit length;
+         threshold $\theta$; window $w$; back-step $b$; minimum gap $m$
+\Ensure  node frame indices $\phi(1) \dots \phi(M)$
+\State $\phi \gets [\,1\,]$; \quad $\mathrm{base} \gets 1$; \quad $t \gets 2$; \quad $B \gets [\;]$
+\While{$t \le N$}
+  \State append $\mathbf{f}_t^{\!\top} \mathbf{f}_{\mathrm{base}}$ to $B$
+  \If{$\lvert B \rvert > w$} \State drop the oldest entry of $B$ \EndIf
+  \If{$\mathrm{mean}(B) < \theta$}
+     \State $n \gets \min\bigl(\max(t-b,\ \mathrm{base}+m),\ N\bigr)$
+     \State append $n$ to $\phi$
+     \State $\mathrm{base} \gets n$; \quad $t \gets n+1$; \quad $B \gets [\;]$
+  \Else
+     \State $t \gets t+1$
+  \EndIf
+\EndWhile
+\end{algorithmic}
+\end{algorithm}
+
+
+% ══════════════════════════════════════════════════════════
+% Algorithm 2 — Candidate Lists and the Four Strategies
+% ══════════════════════════════════════════════════════════
+
+\begin{algorithm}[t]
+\caption{Candidate lists and the four strategies}
+\label{alg:strategies}
+\begin{algorithmic}[1]
+\Require query $i$; global vectors $\mathbf{g}$; semantic vectors
+         $\mathbf{s}$; eligible set $\mathcal{C}(i)$; pool size $K$;
+         threshold $\tau$; inlier count $\kappa(\cdot,\cdot)$
+\Ensure  one proposed pair per strategy, and its acceptance
+\State $\mathcal{G}_K \gets$ the $K$ nodes of $\mathcal{C}(i)$ with largest $\mathbf{g}_i^{\!\top}\mathbf{g}_j$
+\State $\mathcal{S}_K \gets$ the $K$ nodes of $\mathcal{C}(i)$ with largest $\mathbf{s}_i^{\!\top}\mathbf{s}_j$
+\Statex
+\State $j_1 \gets \arg\max_{j \in \mathcal{C}(i)} \mathbf{g}_i^{\!\top}\mathbf{g}_j$
+       \Comment{S1 — global only}
+\State $j_2 \gets \arg\max_{j \in \mathcal{G}_K} \kappa(i,j)$
+       \Comment{S2 — global then local}
+\State $j_3 \gets \arg\max_{j \in \mathcal{G}_{K/2} \cup \mathcal{S}_{K/2}} \kappa(i,j)$
+       \Comment{S3 — semantic supply then local}
+\State $j_4 \gets \arg\max_{j \in \mathcal{G}_K} \mathbf{s}_i^{\!\top}\mathbf{s}_j$
+       \Comment{S4 — semantic re-ranking}
+\Statex
+\ForAll{$\bullet \in \{1,2,3,4\}$}
+  \State accept $(i,j_\bullet)$ if $\mathbf{g}_i^{\!\top}\mathbf{g}_{j_\bullet} \ge \tau$
+\EndFor
+\end{algorithmic}
+\end{algorithm}

@@ -1,0 +1,164 @@
+{
+  "MC8_spectrum": {
+    "DINOv2-CLS (weak)": {
+      "E_adj": {
+        "queries": 2404,
+        "cond_loops": 1820,
+        "ref_loops": 1820,
+        "Gamma_10_pct": 93.4,
+        "A84_cond": 0.1602,
+        "Afull_cond": 0.5067,
+        "RP100_cond": 7.75,
+        "A84_fix": 0.1602,
+        "Afull_fix": 0.5067
+      },
+      "E_rte_20m": {
+        "queries": 2404,
+        "cond_loops": 493,
+        "ref_loops": 1820,
+        "Gamma_10_pct": 86.6,
+        "A84_cond": 0.5785,
+        "Afull_cond": 0.7153,
+        "RP100_cond": 28.19,
+        "A84_fix": 0.1567,
+        "Afull_fix": 0.1938
+      }
+    },
+    "ResNet50-GeM (mid)": {
+      "E_adj": {
+        "queries": 2404,
+        "cond_loops": 1820,
+        "ref_loops": 1820,
+        "Gamma_10_pct": 90.4,
+        "A84_cond": 0.1608,
+        "Afull_cond": 0.5869,
+        "RP100_cond": 6.15,
+        "A84_fix": 0.1608,
+        "Afull_fix": 0.5869
+      },
+      "E_rte_20m": {
+        "queries": 2404,
+        "cond_loops": 493,
+        "ref_loops": 1820,
+        "Gamma_10_pct": 91.7,
+        "A84_cond": 0.3863,
+        "Afull_cond": 0.6606,
+        "RP100_cond": 22.72,
+        "A84_fix": 0.1046,
+        "Afull_fix": 0.179
+      }
+    },
+    "DINOv2-VLAD (AnyLoc)": {
+      "E_adj": {
+        "queries": 2404,
+        "cond_loops": 1820,
+        "ref_loops": 1820,
+        "Gamma_10_pct": 97.0,
+        "A84_cond": 0.2624,
+        "Afull_cond": 0.7245,
+        "RP100_cond": 10.33,
+        "A84_fix": 0.2624,
+        "Afull_fix": 0.7245
+      },
+      "E_rte_20m": {
+        "queries": 2404,
+        "cond_loops": 493,
+        "ref_loops": 1820,
+        "Gamma_10_pct": 88.0,
+        "A84_cond": 0.5497,
+        "Afull_cond": 0.7229,
+        "RP100_cond": 42.8,
+        "A84_fix": 0.1489,
+        "Afull_fix": 0.1958
+      }
+    },
+    "DINOv3-VLAD (strong)": {
+      "E_adj": {
+        "queries": 2404,
+        "cond_loops": 1820,
+        "ref_loops": 1820,
+        "Gamma_10_pct": 98.8,
+        "A84_cond": 0.3767,
+        "Afull_cond": 0.8038,
+        "RP100_cond": 6.65,
+        "A84_fix": 0.3767,
+        "Afull_fix": 0.8038
+      },
+      "E_rte_20m": {
+        "queries": 2404,
+        "cond_loops": 493,
+        "ref_loops": 1820,
+        "Gamma_10_pct": 94.9,
+        "A84_cond": 0.5256,
+        "Afull_cond": 0.783,
+        "RP100_cond": 37.12,
+        "A84_fix": 0.1424,
+        "Afull_fix": 0.2121
+      }
+    },
+    "EigenPlaces (VPR)": {
+      "E_adj": {
+        "queries": 2404,
+        "cond_loops": 1820,
+        "ref_loops": 1820,
+        "Gamma_10_pct": 99.7,
+        "A84_cond": 0.881,
+        "Afull_cond": 0.9482,
+        "RP100_cond": 31.7,
+        "A84_fix": 0.881,
+        "Afull_fix": 0.9482
+      },
+      "E_rte_20m": {
+        "queries": 2404,
+        "cond_loops": 493,
+        "ref_loops": 1820,
+        "Gamma_10_pct": 98.4,
+        "A84_cond": 0.8231,
+        "Afull_cond": 0.9001,
+        "RP100_cond": 73.63,
+        "A84_fix": 0.223,
+        "Afull_fix": 0.2438
+      }
+    }
+  },
+  "MC9_hierarchical_stats": {
+    "per_sequence_Delta_A84": [
+      0.0373,
+      0.0592,
+      0.1794,
+      -0.0317,
+      0.2052,
+      -0.1158
+    ],
+    "per_sequence_Delta_Afull": [
+      0.0371,
+      0.0573,
+      0.0936,
+      -0.0183,
+      0.1956,
+      -0.0559
+    ],
+    "per_sequence_Delta_RP100": [
+      -33.06,
+      -11.57,
+      15.57,
+      -19.51,
+      -9.74,
+      -46.53
+    ],
+    "seq_cluster_CI95_A84": [
+      -0.0331,
+      0.1443
+    ],
+    "seq_cluster_CI95_Afull": [
+      -0.0092,
+      0.1165
+    ],
+    "seq_cluster_CI95_RP100": [
+      -32.63,
+      -1.91
+    ],
+    "paired_ttest_p_A84": 0.3169,
+    "paired_ttest_p_Afull": 0.213
+  }
+}

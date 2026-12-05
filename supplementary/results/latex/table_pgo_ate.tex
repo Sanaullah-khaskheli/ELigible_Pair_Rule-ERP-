@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{%
+  Absolute trajectory error (ATE, metres) after pose-graph optimisation
+  with GTSAM. Each column uses one EPR filter on the accepted loop closures.
+  Drift~before: raw odometry error with no loop closure.
+  No~filter: all S1 proposals accepted without an EPR guard.
+  Dashes mean no proposals passed that filter, so no update was applied.%
+}
+\label{tab:pgo_ate}
+\begin{tabular}{@{}l rrrrr@{}}
+\toprule
+Seq & Drift & No filter & $\mathcal{E}_{\mathrm{adj}}$ & $\mathcal{E}_{\mathrm{frm},100}$ & $\mathcal{E}_{\mathrm{rte},20}$ \\
+\midrule
+KITTI_00 & 29.94 & 29.94 & 1.77 & 1.37 & 1.37 \\
+KITTI_02 & 34.21 & 34.21 & 11.03 & 11.73 & 11.73 \\
+KITTI_05 & 10.52 & 10.52 & 6.94 & 7.04 & 7.04 \\
+KITTI_07 & 3.01 & 3.01 & 3.86 & --- & --- \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,206 @@
+{
+  "KITTI_00": {
+    "E_adj": {
+      "S2": {
+        "loop_nodes": 523,
+        "AUC": 0.799,
+        "R_P100": 35.56,
+        "tau_P100": 92,
+        "threshold": "inlier_count"
+      },
+      "S3": {
+        "loop_nodes": 523,
+        "AUC": 0.6465,
+        "R_P100": 27.53,
+        "tau_P100": 127,
+        "threshold": "inlier_count"
+      }
+    },
+    "E_rte_20m": {
+      "S2": {
+        "loop_nodes": 224,
+        "AUC": 0.8047,
+        "R_P100": 71.43,
+        "tau_P100": 92,
+        "threshold": "inlier_count"
+      },
+      "S3": {
+        "loop_nodes": 224,
+        "AUC": 0.7757,
+        "R_P100": 63.39,
+        "tau_P100": 127,
+        "threshold": "inlier_count"
+      }
+    }
+  },
+  "KITTI_02": {
+    "E_adj": {
+      "S2": {
+        "loop_nodes": 592,
+        "AUC": 0.8087,
+        "R_P100": 51.35,
+        "tau_P100": 49,
+        "threshold": "inlier_count"
+      },
+      "S3": {
+        "loop_nodes": 592,
+        "AUC": 0.4471,
+        "R_P100": 13.68,
+        "tau_P100": 97,
+        "threshold": "inlier_count"
+      }
+    },
+    "E_rte_20m": {
+      "S2": {
+        "loop_nodes": 86,
+        "AUC": 0.7406,
+        "R_P100": 61.63,
+        "tau_P100": 93,
+        "threshold": "inlier_count"
+      },
+      "S3": {
+        "loop_nodes": 86,
+        "AUC": 0.657,
+        "R_P100": 56.98,
+        "tau_P100": 101,
+        "threshold": "inlier_count"
+      }
+    }
+  },
+  "KITTI_05": {
+    "E_adj": {
+      "S2": {
+        "loop_nodes": 237,
+        "AUC": 0.9507,
+        "R_P100": 81.86,
+        "tau_P100": 53,
+        "threshold": "inlier_count"
+      },
+      "S3": {
+        "loop_nodes": 237,
+        "AUC": 0.8742,
+        "R_P100": 69.2,
+        "tau_P100": 74,
+        "threshold": "inlier_count"
+      }
+    },
+    "E_rte_20m": {
+      "S2": {
+        "loop_nodes": 91,
+        "AUC": 0.7768,
+        "R_P100": 69.23,
+        "tau_P100": 68,
+        "threshold": "inlier_count"
+      },
+      "S3": {
+        "loop_nodes": 91,
+        "AUC": 0.7885,
+        "R_P100": 74.73,
+        "tau_P100": 72,
+        "threshold": "inlier_count"
+      }
+    }
+  },
+  "KITTI_06": {
+    "E_adj": {
+      "S2": {
+        "loop_nodes": 116,
+        "AUC": 0.9014,
+        "R_P100": 59.48,
+        "tau_P100": 94,
+        "threshold": "inlier_count"
+      },
+      "S3": {
+        "loop_nodes": 116,
+        "AUC": 0.7899,
+        "R_P100": 45.69,
+        "tau_P100": 125,
+        "threshold": "inlier_count"
+      }
+    },
+    "E_rte_20m": {
+      "S2": {
+        "loop_nodes": 63,
+        "AUC": 0.9315,
+        "R_P100": 92.06,
+        "tau_P100": 96,
+        "threshold": "inlier_count"
+      },
+      "S3": {
+        "loop_nodes": 63,
+        "AUC": 0.9177,
+        "R_P100": 74.6,
+        "tau_P100": 127,
+        "threshold": "inlier_count"
+      }
+    }
+  },
+  "KITTI_07": {
+    "E_adj": {
+      "S2": {
+        "loop_nodes": 127,
+        "AUC": 0.7879,
+        "R_P100": 66.14,
+        "tau_P100": 49,
+        "threshold": "inlier_count"
+      },
+      "S3": {
+        "loop_nodes": 127,
+        "AUC": 0.6033,
+        "R_P100": 27.56,
+        "tau_P100": 90,
+        "threshold": "inlier_count"
+      }
+    },
+    "E_rte_20m": {
+      "S2": {
+        "loop_nodes": 16,
+        "AUC": 0.6875,
+        "R_P100": 68.75,
+        "tau_P100": 55,
+        "threshold": "inlier_count"
+      },
+      "S3": {
+        "loop_nodes": 16,
+        "AUC": 0.4375,
+        "R_P100": 43.75,
+        "tau_P100": 89,
+        "threshold": "inlier_count"
+      }
+    }
+  },
+  "KITTI_09": {
+    "E_adj": {
+      "S2": {
+        "loop_nodes": 225,
+        "AUC": 0.6903,
+        "R_P100": 0.89,
+        "tau_P100": 168,
+        "threshold": "inlier_count"
+      },
+      "S3": {
+        "loop_nodes": 225,
+        "AUC": 0.3361,
+        "R_P100": 0.89,
+        "tau_P100": 168,
+        "threshold": "inlier_count"
+      }
+    },
+    "E_rte_20m": {
+      "S2": {
+        "loop_nodes": 13,
+        "AUC": 0.1538,
+        "R_P100": 15.38,
+        "tau_P100": 168,
+        "threshold": "inlier_count"
+      },
+      "S3": {
+        "loop_nodes": 13,
+        "AUC": 0.1538,
+        "R_P100": 15.38,
+        "tau_P100": 168,
+        "threshold": "inlier_count"
+      }
+    }
+  }
+}

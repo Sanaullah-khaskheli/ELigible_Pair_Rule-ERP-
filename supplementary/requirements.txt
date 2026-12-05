@@ -1,0 +1,26 @@
+# Python dependencies for EPR supplementary code
+# Tested on Python 3.10, Kaggle GPU environment (Nov 2026)
+
+# Core numerical
+numpy>=1.24
+scipy>=1.11
+
+# Computer vision — local feature matching
+kornia>=0.7.0           # RANSAC via kornia.geometry.ransac.RANSAC
+lightglue>=0.1          # LightGlue matcher (aliked+lightglue)
+# ALIKED is bundled with LightGlue; install via:
+#   pip install git+https://github.com/cvg/LightGlue
+
+# Deep features
+torch>=2.0
+torchvision>=0.15
+
+# Utilities
+pathlib2>=2.3           # std lib in Python 3.4+; listed for completeness
+tqdm>=4.65
+
+# Pose-graph optimisation (Cell 4 reads pre-computed JSON — no GTSAM needed on Kaggle)
+# For local 6-DoF PGO experiments (Section IX-L/O), scipy.optimize.least_squares is used.
+
+# DINOv2 descriptors — pre-cached in nodecache dataset; no inference needed on Kaggle
+# EigenPlaces — pre-cached in kitti-vprcache dataset; no inference needed on Kaggle

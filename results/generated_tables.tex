@@ -1,0 +1,59 @@
+% --- UPGRADE 1: LITERATURE PROTOCOL AUDIT TABLE ---
+\begin{table*}[t]
+\centering
+\caption{Audit of evaluation protocols across representative SLAM and visual place-recognition studies. While ground-truth distance tolerances are usually reported, the Eligible-Pair Rule (EPR) is systematically omitted from paper text.}
+\label{tab:lit_audit}
+\small
+\begin{tabular}{@{}llllcl@{}}
+\toprule
+Method & Venue & Reported Metrics & GT Rule Stated & EPR Stated & Actual Exclusion Mechanism \\
+\midrule
+FAB-MAP \cite{cummins2008fabmap} & IJRR'08 & PR curve, $R_{P100}$ & Yes & No & Sliding window exclusion \\
+DBoW2 \cite{galvez2012bags} & PR curve, $R_{P100}$ & Yes & No & Covisibility / recent frames \\
+SeqSLAM \cite{milford2012seqslam} & PR curve, AUC & Yes & No & Two-traverse gallery \\
+ORB-SLAM \cite{mur2015orb} & PR, ATE & Partial & No & Covisibility graph filter \\
+NetVLAD \cite{arandjelovic2016netvlad} & Recall@$K$ & Yes & No & Disjoint query/db split \\
+RTAB-Map \cite{labbe2019rtab} & JFR'19 & PR, $R_{P100}$, ATE & Yes & No & Short-term memory buffer \\
+VPR-Bench \cite{zaffar2021vpr} & IJCV'21 & Recall@$K$, EP & Yes & No & Dataset-dependent gallery \\
+CosPlace \cite{berton2022rethinking} & Recall@$K$ & Yes & No & Disjoint query/db split \\
+LCDNet \cite{cattaneo2022lcdnet} & AP, Registration & Yes & No & Frame/time gap in eval script \\
+EigenPlaces \cite{berton2023eigenplaces} & Recall@$K$ & Yes & No & Disjoint query/db split \\
+AnyLoc \cite{keetha2023anyloc} & Recall@$K$ & Yes & No & Disjoint query/db split \\
+SALAD \cite{izquierdo2024optimal} & Recall@$K$ & Yes & No & Disjoint query/db split \\
+SelaVPR \cite{lu2024towards} & ICLR'24 & Recall@$K$ & Yes & No & Disjoint query/db split \\
+Multimodal LCD \cite{jiang2025multimodal} & Elec.'25 & AP, Recall@100 & No & No & Unstated \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+% --- UPGRADE 2: FRAME-GAP EXCLUSION E_frm(Delta) ---
+\begin{table}[t]
+\centering
+\caption{Comparison of adjacent ($\mathcal{E}_{\mathrm{adj}}$), frame-gap ($\mathcal{E}_{\mathrm{frm}}(\Delta)$), and route-gap ($\mathcal{E}_{\mathrm{rte}}(20\,\mathrm{m})$) rules (Area $A$).}
+\label{tab:frame_gap}
+\scriptsize
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Sequence & $\mathcal{E}_{\mathrm{adj}}$ & $\Delta=50$ & $\Delta=100$ & $\Delta=200$ & $\mathcal{E}_{\mathrm{rte}}(20\,\mathrm{m})$ \\
+\midrule
+KITTI-360 0000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+OxfordCC 2024-03-18-christ-church-01 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+KITTI 00 & 0.137 & 0.059 & 0.051 & 0.055 & 0.000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% --- UPGRADE 3: CROSS-CONDITION & MULTI-SESSION (SVOX, NCLT, ST LUCIA) ---
+\begin{table}[t]
+\centering
+\caption{Rule sensitivity across day--night, seasonal, and multi-traverse benchmarks (Area $A$).}
+\label{tab:cross_cond}
+\scriptsize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Dataset Split & $\mathcal{E}_{\mathrm{adj}}$ (AUC) & $\mathcal{E}_{\mathrm{rte}}(20\,\mathrm{m})$ (AUC) & Online $\mathcal{E}^{<}_{\mathrm{rte}}$ (AUC) \\
+\midrule
+NCLT 2012-01-08 vs 2012-01-22 & 1.000 & 1.000 & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,98 @@
+{
+  "NCLT_2012-01-08_vs_2012-01-22": {
+    "E_adj_offline": {
+      "loop_nodes": 2066,
+      "AUC": 1.0,
+      "R_P100": 100.0,
+      "tau_P100": 0.4051
+    },
+    "E_rte_20m_offline": {
+      "loop_nodes": 2066,
+      "AUC": 1.0,
+      "R_P100": 100.0,
+      "tau_P100": 0.3391
+    },
+    "E_rte_20m_online": {
+      "loop_nodes": 982,
+      "AUC": 1.0,
+      "R_P100": 100.0,
+      "tau_P100": 0.368
+    }
+  },
+  "SVOX_night": {
+    "E_adj_offline": {
+      "loop_nodes": 823,
+      "AUC": 0.0004,
+      "R_P100": 0.61,
+      "tau_P100": 0.7093
+    },
+    "E_rte_20m_offline": {
+      "loop_nodes": 0,
+      "AUC": 0.0,
+      "R_P100": 0.0,
+      "tau_P100": 1.0
+    }
+  },
+  "SVOX_rain": {
+    "E_adj_offline": {
+      "loop_nodes": 937,
+      "AUC": 0.0,
+      "R_P100": 0.11,
+      "tau_P100": 0.8697
+    },
+    "E_rte_20m_offline": {
+      "loop_nodes": 0,
+      "AUC": 0.0,
+      "R_P100": 0.0,
+      "tau_P100": 1.0
+    }
+  },
+  "SVOX_overcast": {
+    "E_adj_offline": {
+      "loop_nodes": 872,
+      "AUC": 0.0016,
+      "R_P100": 0.23,
+      "tau_P100": 0.8747
+    },
+    "E_rte_20m_offline": {
+      "loop_nodes": 0,
+      "AUC": 0.0,
+      "R_P100": 0.0,
+      "tau_P100": 1.0
+    }
+  },
+  "SVOX_snow": {
+    "E_adj_offline": {
+      "loop_nodes": 870,
+      "AUC": 0.0013,
+      "R_P100": 1.03,
+      "tau_P100": 0.8296
+    },
+    "E_rte_20m_offline": {
+      "loop_nodes": 0,
+      "AUC": 0.0,
+      "R_P100": 0.0,
+      "tau_P100": 1.0
+    }
+  },
+  "StLucia": {
+    "E_adj_offline": {
+      "loop_nodes": 1464,
+      "AUC": 0.0074,
+      "R_P100": 2.12,
+      "tau_P100": 0.9248
+    },
+    "E_rte_20m_offline": {
+      "loop_nodes": 0,
+      "AUC": 0.0,
+      "R_P100": 0.0,
+      "tau_P100": 1.0
+    },
+    "E_rte_20m_online": {
+      "loop_nodes": 250,
+      "AUC": 0.0,
+      "R_P100": 0.0,
+      "tau_P100": 1.0
+    }
+  }
+}
